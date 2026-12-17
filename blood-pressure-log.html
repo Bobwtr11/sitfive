@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free printable blood pressure log, one page (morning and evening)</title>
+<meta name="description" content="Print a free one-page blood pressure log: 14 days, two readings each morning and evening. No sign-up.">
+<link rel="stylesheet" href="style.css">
+<style>
+table { width: 100%; border-collapse: collapse; background: var(--card); font-size: 14px; }
+th, td { border: 1px solid var(--muted); padding: 4px; text-align: center; }
+td { height: 26px; }
+.wrap { overflow-x: auto; }
+.fields { display: flex; gap: 24px; } .fields span { flex: 1; border-bottom: 1px solid var(--muted); padding-top: 12px; }
+@media print {
+  :root { --bg: #fff; --card: #fff; --text: #000; --muted: #444; --accent: #000; }
+  @page { margin: 12mm; }
+  body { font-size: 12px; } main { max-width: none; padding: 0; } h1 { font-size: 20px; margin: 0 0 4px; } p { margin: 6px 0; }
+  .screen { display: none; } td { height: 34px; }
+}
+</style></head><body><main>
+<h1>Blood pressure log</h1>
+<p class="screen">Fourteen days on one page, with two readings each morning and evening. Free, no sign-up.</p>
+<p class="screen"><button class="button" onclick="print()">Print this page</button></p>
+<p class="fields"><span>Name</span><span>From</span><span>To</span></p>
+<div class="wrap"><table>
+<thead><tr><th rowspan="2">Date</th><th colspan="3">Morning</th><th colspan="3">Evening</th><th rowspan="2">Notes</th></tr>
+<tr><th>1st</th><th>2nd</th><th>Pulse</th><th>1st</th><th>2nd</th><th>Pulse</th></tr></thead>
+<tbody>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<p>Write each reading as top number / bottom number, for example 128/76. Sit quietly for 5 minutes first, feet flat, arm supported at heart level. Wait one minute between two readings.</p>
+<p>This log is not medical advice. Share it with your doctor.</p>
+<div class="screen">
+<h2>Rather keep it on your phone?</h2>
+<p><a href="index.html">Sit Five</a> is the iPhone version of this page. Keeping your readings is free. Averages by period and a report for your doctor come with a subscription.</p>
+</div>
+</main></body></html>
